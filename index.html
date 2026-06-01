@@ -1,0 +1,1558 @@
+<!--
+==============================================
+DIGITAL DHINDORA — US & CANADA LANDING PAGE (usca.html)
+PRE-LAUNCH CHECKLIST — Complete before sharing the live URL
+==============================================
+
+REQUIRED — DO THESE BEFORE LAUNCH:
+[x] 1. CALENDLY_URL set: https://bookings.cloud.microsoft/bookwithme/user/17e344e0f2e04fbebb7defc2a87bdced%40digitaldhindora.com/meetingtype/PpbvsN0WzkKJuHHlzf_26g2?anonymous&ismsaljsauthenabled
+[ ] 2. Set Formspree form action URL (search: FORMSPREE_PLACEHOLDER)
+       Sign up free at formspree.io, create a form, copy the endpoint URL
+[ ] 3. Add US/Canada phone number (search: US/CA PHONE NUMBER)
+[ ] 4. Add real founder/team photos (search: IMAGE: founder)
+[ ] 5. Replace testimonial placeholders with real US/Canada client quotes
+[ ] 6. Confirm all social links are correct (LinkedIn, Instagram, Facebook)
+[ ] 7. Add Google Analytics or GA4 tracking script in <head>
+[ ] 8. Test on iPhone Safari AND Android Chrome at 390px width
+[ ] 9. Test contact form submission end-to-end (check Formspree dashboard)
+[ ] 10. Verify all Calendly links open the correct booking page
+[ ] 11. Check all anchor links scroll to correct sections with correct offset
+
+OPTIONAL — AFTER LAUNCH:
+[ ] Add LinkedIn Insight Tag (essential for SaaS and real estate retargeting)
+[ ] Add Meta Pixel
+[ ] Add Google Tag Manager container
+[ ] Add Hotjar or Microsoft Clarity for session recording
+[ ] Replace adapted case studies with real US/Canada client work when available
+[ ] A/B test hero headline: "More Revenue. More Pipeline. More Market Share." vs alternative
+==============================================
+-->
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Marketing for US &amp; Canadian E-commerce, SaaS &amp; Real Estate | Digital Dhindora</title>
+  <meta name="description" content="Performance marketing, SEO, and PR &amp; branding for North American SMEs in e-commerce, SaaS, and real estate. Average 6–8× ROAS. Book a free strategy call." />
+  <meta property="og:title" content="Digital Marketing for US &amp; Canadian E-commerce, SaaS &amp; Real Estate | Digital Dhindora" />
+  <meta property="og:description" content="Award-winning performance marketing, SEO, and brand strategy for North American SMEs. 29%+ average conversion uplift. Book your free consultation." />
+  <meta property="og:url" content="https://digitaldhindora.com/usca" />
+  <link rel="canonical" href="https://digitaldhindora.com/usca" />
+  <!-- Favicon — DD logo mark (inline base64 SVG — no external file needed) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMwQTBBMEEiLz4KICA8cmVjdCB4PSIxNCIgeT0iMTQiIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgcng9IjYiIGZpbGw9IiNGRjREMDAiLz4KPC9zdmc+" />
+  <meta name="theme-color" content="#FF4D00" />
+  <!-- Schema Markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Digital Dhindora",
+    "url": "https://digitaldhindora.com/usca",
+    "description": "Award-winning performance marketing, SEO, and PR & branding agency serving US and Canadian SMEs in e-commerce, SaaS, and real estate.",
+    "areaServed": ["United States", "Canada"],
+    "serviceType": ["Performance Marketing", "Search Engine Optimization", "Public Relations", "Brand Strategy"],
+    "award": "Global Digital Marketing Awards 2026 — Best Performance Marketing & SEO Agency"
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:opsz,wght@9..144,300;9..144,500&display=swap" rel="stylesheet" />
+
+  <style>
+    /* =============================================
+       CSS VARIABLES & RESET
+    ============================================= */
+    :root {
+      --color-primary:        #0A0A0A;
+      --color-accent:         #FF4D00;
+      --color-accent-light:   #FFF0EB;
+      --color-bg:             #FAFAF8;
+      --color-surface:        #FFFFFF;
+      --color-surface-2:      #F4F3F0;
+      --color-text-primary:   #0A0A0A;
+      --color-text-secondary: #5C5C5C;
+      --color-text-tertiary:  #9B9B9B;
+      --color-border:         #E8E6E1;
+      --color-border-strong:  #C8C5BF;
+      --font-display: 'Fraunces', Georgia, serif;
+      --font-body:    'DM Sans', system-ui, sans-serif;
+      --radius-sm:   6px;
+      --radius-md:   12px;
+      --radius-lg:   20px;
+      --radius-pill: 100px;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.06);
+      --shadow-md: 0 4px 16px rgba(0,0,0,0.08);
+      --shadow-lg: 0 12px 40px rgba(0,0,0,0.10);
+      --max-width: 1160px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font-body);
+      background: var(--color-bg);
+      color: var(--color-text-primary);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+
+    /* =============================================
+       TYPOGRAPHY
+    ============================================= */
+    .display-xl { font-family: var(--font-display); font-size: clamp(44px,5.5vw,72px); font-weight: 500; line-height: 1.06; letter-spacing: -0.02em; }
+    .display-lg { font-family: var(--font-display); font-size: clamp(34px,4vw,52px);  font-weight: 500; line-height: 1.1;  letter-spacing: -0.02em; }
+    .display-md { font-family: var(--font-display); font-size: clamp(26px,3vw,38px);  font-weight: 500; line-height: 1.15; }
+    .body-lg  { font-size: 18px; line-height: 1.7; }
+    .body-md  { font-size: 16px; line-height: 1.7; }
+    .body-sm  { font-size: 14px; line-height: 1.6; }
+
+    /* =============================================
+       LAYOUT
+    ============================================= */
+    .container { max-width: var(--max-width); margin: 0 auto; padding: 0 24px; }
+
+    /* =============================================
+       EYEBROW
+    ============================================= */
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 11px; font-weight: 600; letter-spacing: 0.1em;
+      text-transform: uppercase; color: var(--color-accent); margin-bottom: 14px;
+    }
+    .eyebrow::before { content: ''; width: 18px; height: 2px; background: var(--color-accent); border-radius: 2px; flex-shrink: 0; }
+    .eyebrow--white { color: rgba(255,255,255,0.7); }
+    .eyebrow--white::before { background: rgba(255,255,255,0.7); }
+
+    /* =============================================
+       BUTTONS
+    ============================================= */
+    .btn-primary {
+      background: var(--color-accent); color: #fff; padding: 14px 28px;
+      border-radius: var(--radius-pill); font-family: var(--font-body);
+      font-size: 15px; font-weight: 600; border: none; cursor: pointer;
+      text-decoration: none; display: inline-flex; align-items: center; gap: 8px;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .btn-primary:hover { transform: translateY(-1px); box-shadow: var(--shadow-md); }
+    .btn-large { padding: 18px 36px; font-size: 17px; }
+    .btn-small { padding: 10px 20px; font-size: 13px; }
+
+    .btn-ghost {
+      background: transparent; color: var(--color-text-primary);
+      padding: 13px 27px; border-radius: var(--radius-pill);
+      font-family: var(--font-body); font-size: 15px; font-weight: 600;
+      border: 1.5px solid var(--color-border-strong); text-decoration: none;
+      display: inline-flex; align-items: center; gap: 8px;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .btn-ghost:hover { border-color: var(--color-primary); background: var(--color-surface-2); }
+    .btn-ghost--dark { color: rgba(255,255,255,0.85); border-color: rgba(255,255,255,0.3); }
+    .btn-ghost--dark:hover { border-color: rgba(255,255,255,0.7); background: rgba(255,255,255,0.07); }
+
+    .btn-white {
+      background: #fff; color: var(--color-accent); padding: 14px 28px;
+      border-radius: var(--radius-pill); font-family: var(--font-body);
+      font-size: 15px; font-weight: 600; border: none; cursor: pointer;
+      text-decoration: none; display: inline-flex; align-items: center; gap: 8px;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .btn-white:hover { transform: translateY(-1px); box-shadow: 0 6px 24px rgba(0,0,0,0.15); }
+
+    /* =============================================
+       SCROLL REVEAL
+    ============================================= */
+    [data-reveal] { opacity: 0; transform: translateY(24px); transition: opacity 0.5s ease, transform 0.5s ease; }
+    [data-reveal].revealed { opacity: 1; transform: translateY(0); }
+
+    /* =============================================
+       AWARD BAR
+    ============================================= */
+    .award-bar {
+      background: var(--color-accent); color: #fff; padding: 10px 24px;
+      display: flex; align-items: center; justify-content: center; gap: 16px;
+      font-size: 13px; font-weight: 500; position: relative; z-index: 100;
+      text-align: center;
+    }
+    .award-bar a { color: #fff; font-weight: 700; text-decoration: underline; text-underline-offset: 2px; white-space: nowrap; }
+    @media (max-width: 600px) { .award-bar { flex-direction: column; gap: 4px; padding: 8px 16px; font-size: 11px; } }
+
+    /* =============================================
+       NAVIGATION
+    ============================================= */
+    .site-nav {
+      position: sticky; top: 0; z-index: 90;
+      background: transparent; transition: background 0.2s ease, box-shadow 0.2s ease; padding: 0 24px;
+    }
+    .site-nav.scrolled { background: rgba(255,255,255,0.97); backdrop-filter: blur(8px); box-shadow: var(--shadow-sm); }
+    .nav-inner { max-width: var(--max-width); margin: 0 auto; height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .nav-logo { display: flex; align-items: center; gap: 8px; font-family: var(--font-display); font-size: 20px; font-weight: 500; color: #fff; text-decoration: none; flex-shrink: 0; transition: color 0.25s; }
+    .site-nav.scrolled .nav-logo { color: var(--color-primary); }
+    .nav-logo-mark { width: 10px; height: 10px; background: var(--color-accent); border-radius: 2px; flex-shrink: 0; }
+    .nav-links { display: flex; align-items: center; gap: 28px; list-style: none; }
+    .nav-links a { font-size: 14px; font-weight: 500; color: rgba(255,255,255,0.75); transition: color 0.15s; text-decoration: none; }
+    .nav-links a:hover { color: #fff; }
+    .site-nav.scrolled .nav-links a { color: var(--color-text-secondary); }
+    .site-nav.scrolled .nav-links a:hover { color: var(--color-primary); }
+    .nav-right { display: flex; align-items: center; gap: 16px; flex-shrink: 0; }
+    .nav-phone { font-size: 14px; font-weight: 500; color: rgba(255,255,255,0.7); transition: color 0.25s; }
+    .site-nav.scrolled .nav-phone { color: var(--color-text-secondary); }
+    .nav-cta { font-size: 13px; padding: 10px 20px; }
+    .nav-hamburger { display: none; background: none; border: none; cursor: pointer; padding: 4px; color: #fff; transition: color 0.25s; }
+    .site-nav.scrolled .nav-hamburger { color: var(--color-primary); }
+
+    /* Mobile overlay */
+    .nav-overlay { display: none; position: fixed; inset: 0; background: var(--color-primary); z-index: 200; flex-direction: column; padding: 28px 32px 40px; overflow-y: auto; }
+    .nav-overlay.open { display: flex; }
+    .nav-overlay-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 48px; }
+    .nav-overlay-logo { display: flex; align-items: center; gap: 8px; font-family: var(--font-display); font-size: 20px; font-weight: 500; color: #fff; }
+    .nav-close { background: none; border: none; cursor: pointer; color: rgba(255,255,255,0.7); padding: 4px; }
+    .nav-overlay-links { list-style: none; display: flex; flex-direction: column; gap: 4px; flex: 1; }
+    .nav-overlay-links a { display: block; font-family: var(--font-display); font-size: clamp(26px,7vw,34px); font-weight: 500; color: rgba(255,255,255,0.75); padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.08); transition: color 0.15s; }
+    .nav-overlay-links a:hover { color: #fff; }
+    .nav-overlay-cta { margin-top: 32px; }
+    .nav-overlay-cta .btn-primary { width: 100%; justify-content: center; }
+
+    @media (max-width: 1023px) { .nav-links, .nav-phone { display: none; } .nav-hamburger { display: flex; } }
+
+    /* =============================================
+       HERO
+    ============================================= */
+    .hero {
+      background: var(--color-primary); min-height: 100vh;
+      display: flex; align-items: center; padding: 100px 24px 80px; overflow: hidden;
+    }
+    .hero-inner { max-width: var(--max-width); margin: 0 auto; width: 100%; display: grid; grid-template-columns: 58fr 42fr; gap: 64px; align-items: center; }
+    .hero-headline { color: #fff; margin-bottom: 24px; }
+    .hero-sub { color: var(--color-text-tertiary); font-size: 16px; line-height: 1.7; margin-bottom: 36px; max-width: 500px; }
+    .hero-cta-row { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-bottom: 32px; }
+    .hero-trust { padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.1); display: flex; align-items: center; gap: 20px; flex-wrap: wrap; font-size: 13px; color: var(--color-text-tertiary); margin-bottom: 24px; }
+    .hero-industry-pills { display: flex; gap: 10px; flex-wrap: wrap; }
+    .industry-pill {
+      font-size: 13px; font-weight: 600; padding: 8px 16px; border-radius: var(--radius-pill);
+      border: 1.5px solid rgba(255,255,255,0.2); color: rgba(255,255,255,0.8);
+      cursor: pointer; background: transparent; transition: background 0.15s, border-color 0.15s, color 0.15s;
+      text-decoration: none; display: inline-flex; align-items: center; gap: 6px;
+    }
+    .industry-pill:hover { background: var(--color-accent); border-color: var(--color-accent); color: #fff; }
+
+    /* Hero visual */
+    .hero-visual { position: relative; height: 420px; display: flex; align-items: center; justify-content: center; }
+    .hero-shape { position: absolute; border-radius: 32px; }
+    .hero-shape-1 { width: 280px; height: 340px; background: var(--color-accent); opacity: 0.10; transform: rotate(-14deg) translate(-40px, 20px); }
+    .hero-shape-2 { width: 240px; height: 300px; background: var(--color-accent); opacity: 0.08; transform: rotate(7deg) translate(32px, -18px); }
+    .hero-shape-3 { width: 200px; height: 260px; background: var(--color-accent); opacity: 0.15; transform: rotate(-2deg) translate(-8px, 8px); border-radius: 40px; }
+    .hero-shape-core { width: 140px; height: 140px; background: var(--color-accent); opacity: 0.9; border-radius: 24px; transform: rotate(8deg); display: flex; align-items: center; justify-content: center; position: relative; z-index: 2; }
+    .hero-shape-core svg { width: 56px; height: 56px; color: #fff; }
+
+    @media (max-width: 1023px) { .hero-inner { grid-template-columns: 1fr; gap: 48px; } .hero { min-height: auto; padding: 80px 24px 60px; } .hero-visual { height: 260px; } }
+    @media (max-width: 768px) { .hero-cta-row { flex-direction: column; align-items: flex-start; } .hero-cta-row .btn-primary, .hero-cta-row .btn-ghost--dark { width: 100%; justify-content: center; } .hero-visual { height: 200px; } }
+
+    /* =============================================
+       STATS STRIP
+    ============================================= */
+    .stats-strip { background: var(--color-surface-2); padding: 48px 24px; }
+    .stats-grid { max-width: var(--max-width); margin: 0 auto; display: grid; grid-template-columns: repeat(4,1fr); gap: 2px; }
+    .stat-item { text-align: center; padding: 36px 24px; background: var(--color-surface); border-radius: var(--radius-md); }
+    .stat-number { font-family: var(--font-display); font-size: 44px; font-weight: 500; color: var(--color-accent); line-height: 1; display: block; margin-bottom: 8px; }
+    .stat-label { font-size: 13px; color: var(--color-text-secondary); font-weight: 500; }
+    @media (max-width: 768px) { .stats-grid { grid-template-columns: 1fr 1fr; } }
+
+    /* =============================================
+       INDUSTRIES
+    ============================================= */
+    .industries-section { padding: 96px 24px; background: var(--color-bg); }
+    .section-head-wrap { max-width: var(--max-width); margin: 0 auto 48px; }
+    .section-subhead { color: var(--color-text-secondary); max-width: 620px; margin-top: 16px; }
+
+    .tab-btn-group { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 40px; max-width: var(--max-width); margin-left: auto; margin-right: auto; }
+    .tab-btn { font-family: var(--font-body); font-size: 14px; font-weight: 600; padding: 10px 20px; border-radius: var(--radius-pill); border: 1.5px solid var(--color-border-strong); background: transparent; color: var(--color-text-secondary); cursor: pointer; transition: background 0.15s, border-color 0.15s, color 0.15s; display: inline-flex; align-items: center; gap: 8px; }
+    .tab-btn:hover { border-color: var(--color-accent); color: var(--color-accent); }
+    .tab-btn.active { background: var(--color-accent); border-color: transparent; color: #fff; }
+
+    .tab-panel { display: none; animation: fadeIn 0.25s ease; }
+    .tab-panel.active { display: block; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+    .tab-panel-inner { max-width: var(--max-width); margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+    .tab-copy-headline { font-family: var(--font-display); font-size: clamp(20px,2.5vw,28px); font-weight: 500; line-height: 1.2; margin-bottom: 20px; }
+    .tab-copy p { font-size: 15px; line-height: 1.7; color: var(--color-text-secondary); margin-bottom: 16px; }
+    .tab-service-pills { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 24px; }
+    .tab-service-pill { font-size: 13px; font-weight: 600; color: var(--color-accent); padding: 6px 14px; border-radius: var(--radius-pill); border: 1.5px solid var(--color-accent); transition: background 0.15s, color 0.15s; text-decoration: none; }
+    .tab-service-pill:hover { background: var(--color-accent); color: #fff; }
+
+    .tab-challenges { display: flex; flex-direction: column; gap: 16px; }
+    .challenge-card { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 20px 24px; box-shadow: var(--shadow-sm); }
+    .challenge-card h4 { font-size: 15px; font-weight: 600; margin-bottom: 6px; }
+    .challenge-card p { font-size: 14px; color: var(--color-text-secondary); line-height: 1.6; }
+
+    @media (max-width: 768px) { .tab-panel-inner { grid-template-columns: 1fr; gap: 32px; } }
+
+    /* =============================================
+       SERVICES
+    ============================================= */
+    .services-section { background: var(--color-primary); padding: 96px 24px; }
+    .services-header { max-width: var(--max-width); margin: 0 auto 64px; }
+    .services-header .section-subhead { color: var(--color-text-tertiary); }
+    .services-grid { max-width: var(--max-width); margin: 0 auto; display: grid; grid-template-columns: repeat(3,1fr); gap: 20px; }
+
+    .service-card { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08); border-radius: var(--radius-lg); padding: 32px; display: flex; flex-direction: column; gap: 14px; transition: background 0.2s, border-color 0.2s; }
+    .service-card:hover { background: rgba(255,255,255,0.08); border-color: rgba(255,255,255,0.16); }
+    .service-num { font-family: var(--font-display); font-size: 48px; font-weight: 300; color: var(--color-accent); line-height: 1; }
+    .service-icon { width: 28px; height: 28px; color: var(--color-accent); }
+    .service-title { font-family: var(--font-display); font-size: 24px; font-weight: 500; color: #fff; }
+    .service-outcome { font-size: 13px; font-weight: 600; color: var(--color-accent); display: flex; align-items: center; gap: 6px; }
+    .service-outcome::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--color-accent); flex-shrink: 0; }
+    .service-body { font-size: 14px; line-height: 1.7; color: rgba(255,255,255,0.6); }
+
+    .accordion { border-top: 1px solid rgba(255,255,255,0.08); margin-top: 4px; }
+    .accordion-item { border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .accordion-trigger { width: 100%; background: none; border: none; cursor: pointer; padding: 13px 0; display: flex; align-items: center; justify-content: space-between; gap: 10px; font-family: var(--font-body); font-size: 13px; font-weight: 600; color: rgba(255,255,255,0.7); text-align: left; transition: color 0.15s; }
+    .accordion-trigger:hover { color: #fff; }
+    .accordion-trigger.open { color: var(--color-accent); }
+    .accordion-arrow { width: 16px; height: 16px; flex-shrink: 0; transition: transform 0.2s; }
+    .accordion-trigger.open .accordion-arrow { transform: rotate(180deg); }
+    .accordion-body { overflow: hidden; max-height: 0; transition: max-height 0.3s ease, padding-bottom 0.3s ease; }
+    .accordion-body.open { max-height: 600px; padding-bottom: 14px; }
+    .accordion-body p { font-size: 13px; line-height: 1.6; color: rgba(255,255,255,0.45); }
+
+    .service-cta { margin-top: auto; padding-top: 8px; }
+    .service-cta a { font-size: 13px; font-weight: 600; color: var(--color-accent); display: inline-flex; align-items: center; gap: 6px; transition: gap 0.15s; }
+    .service-cta a:hover { gap: 10px; }
+
+    @media (max-width: 1023px) { .services-grid { grid-template-columns: 1fr; max-width: 580px; } }
+
+    /* =============================================
+       RESULTS (Case Studies)
+    ============================================= */
+    .results-section { padding: 96px 24px; background: var(--color-bg); }
+    .cs-grid { max-width: var(--max-width); margin: 0 auto; display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; }
+    .cs-card { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-lg); overflow: hidden; display: flex; flex-direction: column; box-shadow: var(--shadow-sm); transition: box-shadow 0.2s, transform 0.2s; }
+    .cs-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-3px); }
+    .cs-cover { height: 200px; display: flex; align-items: center; justify-content: center; }
+    .cs-cover-icon { width: 48px; height: 48px; color: var(--color-accent); opacity: 0.7; }
+    .cs-body { padding: 24px 28px; display: flex; flex-direction: column; flex: 1; }
+    .cs-tags { display: flex; gap: 8px; align-items: center; margin-bottom: 14px; flex-wrap: wrap; }
+    .cs-cat-badge { font-size: 11px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--color-accent); background: var(--color-accent-light); padding: 3px 10px; border-radius: var(--radius-pill); }
+    .cs-industry-tag { font-size: 11px; color: var(--color-text-tertiary); font-weight: 500; }
+    .cs-title { font-family: var(--font-display); font-size: 19px; font-weight: 500; line-height: 1.25; margin-bottom: 16px; }
+    .cs-metrics { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 14px; align-items: flex-start; }
+    .cs-metric-value { font-family: var(--font-display); font-size: 20px; font-weight: 500; color: var(--color-accent); line-height: 1; display: block; }
+    .cs-metric-label { font-size: 11px; color: var(--color-text-tertiary); font-weight: 500; display: block; margin-top: 2px; }
+    .cs-body-text { font-size: 14px; line-height: 1.65; color: var(--color-text-secondary); margin-bottom: 10px; }
+    .cs-relevance { font-size: 13px; font-style: italic; color: var(--color-text-tertiary); line-height: 1.6; margin-bottom: 20px; }
+    .cs-link { margin-top: auto; font-size: 14px; font-weight: 600; color: var(--color-accent); display: inline-flex; align-items: center; gap: 6px; transition: gap 0.15s; }
+    .cs-link:hover { gap: 10px; }
+
+    @media (max-width: 1023px) { .cs-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 768px) { .cs-grid { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 16px; padding-bottom: 16px; } .cs-card { min-width: 300px; scroll-snap-align: start; } }
+
+    /* =============================================
+       WHY DD
+    ============================================= */
+    .why-section { background: var(--color-surface-2); padding: 96px 24px; }
+    .value-grid { max-width: var(--max-width); margin: 0 auto; display: grid; grid-template-columns: repeat(3,1fr); gap: 20px; }
+    .value-card { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: 26px 28px; box-shadow: var(--shadow-sm); transition: box-shadow 0.2s, transform 0.2s; }
+    .value-card:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
+    .value-card-icon { width: 28px; height: 28px; color: var(--color-accent); margin-bottom: 14px; }
+    .value-card h3 { font-size: 16px; font-weight: 600; margin-bottom: 8px; }
+    .value-card p { font-size: 14px; line-height: 1.65; color: var(--color-text-secondary); }
+    @media (max-width: 1023px) { .value-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 480px) { .value-grid { grid-template-columns: 1fr; } }
+
+    /* =============================================
+       PROCESS
+    ============================================= */
+    .process-section { padding: 96px 24px; background: var(--color-bg); }
+    .process-sub { color: var(--color-text-secondary); font-size: 16px; line-height: 1.7; max-width: 560px; margin-top: 16px; }
+    .process-steps { max-width: var(--max-width); margin: 48px auto 0; display: grid; grid-template-columns: repeat(4,1fr); gap: 0; position: relative; }
+    .process-steps::before { content: ''; position: absolute; top: 26px; left: calc(12.5% + 24px); right: calc(12.5% + 24px); height: 2px; background: var(--color-border); z-index: 0; }
+    .process-step { padding: 0 20px; position: relative; z-index: 1; }
+    .step-num-wrap { width: 52px; height: 52px; border-radius: 50%; background: var(--color-bg); border: 2px solid var(--color-border); display: flex; align-items: center; justify-content: center; margin-bottom: 18px; transition: background 0.2s, border-color 0.2s; }
+    .process-step:hover .step-num-wrap { background: var(--color-accent-light); border-color: var(--color-accent); }
+    .step-num { font-family: var(--font-display); font-size: 52px; font-weight: 300; color: var(--color-accent); line-height: 0.9; display: block; }
+    .step-timing { font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-text-tertiary); margin-bottom: 6px; }
+    .step-title { font-size: 17px; font-weight: 600; margin-bottom: 8px; }
+    .step-desc { font-size: 14px; line-height: 1.65; color: var(--color-text-secondary); margin-bottom: 10px; }
+    .step-output { font-size: 12px; font-weight: 600; color: var(--color-accent); font-style: italic; }
+
+    @media (max-width: 1023px) { .process-steps { grid-template-columns: 1fr 1fr; gap: 32px; } .process-steps::before { display: none; } .process-step { padding: 0; } }
+    @media (max-width: 600px) { .process-steps { grid-template-columns: 1fr; } .process-step { border-left: 2px solid var(--color-border); padding-left: 24px; } .step-num-wrap { margin-left: -38px; } }
+
+    /* =============================================
+       CONTACT / DUAL CONVERSION
+    ============================================= */
+    .contact-section { background: var(--color-primary); padding: 96px 24px; }
+    .contact-header { max-width: var(--max-width); margin: 0 auto 48px; }
+    .contact-header .section-subhead { color: var(--color-text-tertiary); }
+    .contact-cols { max-width: var(--max-width); margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+
+    .contact-col-primary { background: rgba(255,77,0,0.08); border: 1px solid rgba(255,77,0,0.2); border-radius: var(--radius-lg); padding: 36px; }
+    .contact-col-secondary { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: var(--radius-lg); padding: 36px; }
+    .contact-col-label { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-accent); margin-bottom: 12px; display: block; }
+    .contact-col-title { font-size: 20px; font-weight: 600; color: #fff; margin-bottom: 10px; }
+    .contact-col-body { font-size: 14px; color: var(--color-text-tertiary); line-height: 1.65; margin-bottom: 20px; }
+    .contact-expect { list-style: none; margin-bottom: 28px; display: flex; flex-direction: column; gap: 9px; }
+    .contact-expect li { font-size: 14px; color: rgba(255,255,255,0.65); display: flex; align-items: flex-start; gap: 10px; line-height: 1.5; }
+    .expect-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--color-accent); flex-shrink: 0; margin-top: 5px; }
+    .contact-availability { margin-top: 14px; font-size: 13px; color: var(--color-text-tertiary); }
+
+    /* Contact form */
+    .contact-form input, .contact-form select, .contact-form textarea {
+      width: 100%; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12);
+      border-radius: var(--radius-md); color: #fff; padding: 12px 16px;
+      font-size: 14px; font-family: var(--font-body); margin-bottom: 12px;
+      transition: border-color 0.15s; outline: none;
+    }
+    .contact-form input::placeholder, .contact-form textarea::placeholder { color: rgba(255,255,255,0.35); }
+    .contact-form input:focus, .contact-form select:focus, .contact-form textarea:focus { border-color: var(--color-accent); }
+    .contact-form select { color: rgba(255,255,255,0.6); cursor: pointer; appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='rgba(255,255,255,0.4)' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 14px center; }
+    .contact-form select option { background: #1A1A1A; color: #fff; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    @media (max-width: 480px) { .form-row { grid-template-columns: 1fr; } }
+    .form-submit { width: 100%; justify-content: center; margin-top: 4px; }
+    .form-submit:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+
+    .contact-direct { text-align: center; max-width: var(--max-width); margin: 32px auto 0; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.08); }
+    .contact-direct p { color: var(--color-text-tertiary); font-size: 13px; margin-bottom: 10px; }
+    .contact-direct-links { display: flex; gap: 24px; justify-content: center; flex-wrap: wrap; font-size: 14px; }
+    .contact-direct-links a { color: rgba(255,255,255,0.75); transition: color 0.15s; }
+    .contact-direct-links a:hover { color: #fff; }
+    .contact-direct-links .wa-link { color: var(--color-accent); font-weight: 600; }
+
+    @media (max-width: 768px) { .contact-cols { grid-template-columns: 1fr; } }
+
+    /* =============================================
+       TRUST / RECOGNITION
+    ============================================= */
+    .trust-section { padding: 96px 24px; background: var(--color-bg); }
+    .awards-row { max-width: var(--max-width); margin: 0 auto 56px; display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .award-card { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: 32px; display: flex; gap: 20px; box-shadow: var(--shadow-sm); }
+    .award-icon { width: 48px; height: 48px; color: var(--color-accent); flex-shrink: 0; }
+    .award-org { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-text-tertiary); margin-bottom: 6px; }
+    .award-category { font-family: var(--font-display); font-size: 20px; font-weight: 500; margin-bottom: 8px; }
+    .award-desc { font-size: 14px; color: var(--color-text-secondary); line-height: 1.6; margin-bottom: 10px; }
+    .award-link { font-size: 13px; font-weight: 600; color: var(--color-accent); display: inline-flex; align-items: center; gap: 5px; transition: gap 0.15s; }
+    .award-link:hover { gap: 8px; }
+    .award-recipient { font-size: 13px; font-weight: 600; color: var(--color-text-secondary); margin-bottom: 6px; }
+
+    .testimonials-grid { max-width: var(--max-width); margin: 0 auto; display: grid; grid-template-columns: repeat(3,1fr); gap: 20px; }
+    .testimonial-card { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: 28px; box-shadow: var(--shadow-sm); }
+    .testimonial-stars { display: flex; gap: 3px; margin-bottom: 14px; }
+    .testimonial-stars svg { width: 16px; height: 16px; fill: #F59E0B; color: #F59E0B; }
+    .testimonial-quote { font-size: 14px; line-height: 1.7; color: var(--color-text-secondary); font-style: italic; margin-bottom: 20px; }
+    .testimonial-author { display: flex; align-items: center; gap: 12px; }
+    .testimonial-avatar { width: 40px; height: 40px; border-radius: 50%; background: var(--color-accent-light); display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; color: var(--color-accent); flex-shrink: 0; }
+    .testimonial-role { font-size: 13px; font-weight: 600; color: var(--color-text-primary); }
+
+    @media (max-width: 768px) { .awards-row { grid-template-columns: 1fr; } .testimonials-grid { grid-template-columns: 1fr; } }
+
+    /* =============================================
+       FINAL CTA BANNER
+    ============================================= */
+    .cta-banner { background: var(--color-accent); padding: 80px 24px; text-align: center; }
+    .cta-banner-inner { max-width: 680px; margin: 0 auto; }
+    .cta-banner .display-md { color: #fff; margin-bottom: 18px; }
+    .cta-banner-body { color: rgba(255,255,255,0.85); font-size: 17px; line-height: 1.7; margin-bottom: 28px; }
+    .cta-reassure { display: flex; gap: 24px; justify-content: center; flex-wrap: wrap; margin-bottom: 36px; }
+    .cta-reassure span { font-size: 14px; color: rgba(255,255,255,0.9); display: flex; align-items: center; gap: 7px; font-weight: 500; }
+    .cta-reassure svg { width: 16px; height: 16px; flex-shrink: 0; }
+    .cta-sub { margin-top: 16px; font-size: 13px; color: rgba(255,255,255,0.6); }
+
+    /* =============================================
+       FOOTER
+    ============================================= */
+    .site-footer { background: var(--color-primary); border-top: 1px solid rgba(255,255,255,0.06); padding: 28px 24px; }
+    .footer-row-1 { max-width: var(--max-width); margin: 0 auto 14px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+    .footer-logo { display: flex; align-items: center; gap: 8px; font-family: var(--font-display); font-size: 18px; font-weight: 500; color: rgba(255,255,255,0.85); }
+    .footer-copyright { font-size: 13px; color: rgba(255,255,255,0.4); }
+    .footer-socials { display: flex; gap: 12px; }
+    .footer-socials a { color: rgba(255,255,255,0.4); transition: color 0.15s; display: flex; }
+    .footer-socials a:hover { color: rgba(255,255,255,0.9); }
+    .footer-socials svg { width: 20px; height: 20px; }
+    .footer-row-2 { max-width: var(--max-width); margin: 0 auto; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 12px; color: rgba(255,255,255,0.3); }
+    .footer-row-2 a { color: rgba(255,255,255,0.4); transition: color 0.15s; }
+    .footer-row-2 a:hover { color: rgba(255,255,255,0.75); }
+    .footer-row-2 span { color: rgba(255,255,255,0.15); }
+
+    /* =============================================
+       WHATSAPP FLOAT
+    ============================================= */
+    .whatsapp-float {
+      position: fixed; bottom: 24px; right: 24px; z-index: 999;
+      width: 56px; height: 56px; border-radius: 50%;
+      background: #25D366; display: flex; align-items: center; justify-content: center;
+      box-shadow: var(--shadow-lg); transition: transform 0.2s, opacity 0.3s;
+      text-decoration: none; opacity: 0; pointer-events: none;
+    }
+    .whatsapp-float.visible { opacity: 1; pointer-events: auto; }
+    .whatsapp-float:hover { transform: scale(1.08); }
+    .whatsapp-float svg { width: 30px; height: 30px; fill: #fff; }
+    .wa-label { position: absolute; right: 68px; background: var(--color-primary); color: #fff; font-size: 13px; font-weight: 500; padding: 6px 12px; border-radius: var(--radius-pill); white-space: nowrap; opacity: 0; transition: opacity 0.2s; pointer-events: none; }
+    .whatsapp-float:hover .wa-label { opacity: 1; }
+    .wa-dismiss { position: absolute; top: -6px; right: -6px; width: 20px; height: 20px; background: rgba(0,0,0,0.55); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 11px; cursor: pointer; color: #fff; line-height: 1; }
+
+    @media (max-width: 768px) { .whatsapp-float { bottom: 76px; right: 16px; } }
+
+    /* =============================================
+       MOBILE STICKY BAR
+    ============================================= */
+    .mobile-sticky-bar { position: fixed; bottom: 0; left: 0; right: 0; z-index: 998; background: var(--color-primary); border-top: 1px solid rgba(255,255,255,0.1); padding: 12px 20px; display: none; align-items: center; justify-content: space-between; gap: 12px; }
+    .mobile-sticky-bar p { color: #fff; font-size: 13px; margin: 0; flex: 1; }
+    .mobile-sticky-bar.visible { display: flex; }
+    @media (min-width: 769px) { .mobile-sticky-bar { display: none !important; } }
+
+    /* =============================================
+       INDUSTRY BADGE UTILITY
+    ============================================= */
+    .industry-badge { display: inline-block; font-size: 12px; font-weight: 600; padding: 4px 12px; border-radius: var(--radius-pill); background: var(--color-accent-light); color: var(--color-accent); letter-spacing: 0.04em; }
+  </style>
+</head>
+<body>
+
+  <!-- =============================================
+       SECTION 1: AWARD BAR
+  ============================================= -->
+  <div class="award-bar" role="banner">
+    <span>🏆 WINNER: Best Performance Marketing &amp; SEO Agency — Global Digital Marketing Awards 2026</span>
+    <a href="https://digitaldhindora.com/awards.html" rel="noopener">→ See Award</a>
+  </div>
+
+  <!-- =============================================
+       SECTION 2: STICKY NAVIGATION
+  ============================================= -->
+  <header>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <div class="nav-inner">
+        <a href="https://digitaldhindora.com" class="nav-logo" aria-label="Digital Dhindora Home">
+          <span class="nav-logo-mark" aria-hidden="true"></span>Digital Dhindora
+        </a>
+        <ul class="nav-links" role="list">
+          <li><a href="#industries">Industries</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#results">Results</a></li>
+          <li><a href="#how-we-work">How We Work</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-right">
+          <!-- US/CA PHONE NUMBER — replace before launch -->
+          <a href="tel:+1XXXXXXXXXX" class="nav-phone">+1 (XXX) XXX-XXXX</a>
+          <a href="CALENDLY_PLACEHOLDER" class="btn-primary nav-cta" target="_blank" rel="noopener" id="nav-calendly-cta">
+            Book Free Strategy Call →
+          </a>
+        </div>
+        <button class="nav-hamburger" id="nav-hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-overlay">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="nav-overlay" id="nav-overlay" role="dialog" aria-modal="true" aria-label="Navigation menu">
+      <div class="nav-overlay-head">
+        <div class="nav-overlay-logo">
+          <span class="nav-logo-mark" aria-hidden="true"></span>Digital Dhindora
+        </div>
+        <button class="nav-close" id="nav-close" aria-label="Close navigation menu">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+      <ul class="nav-overlay-links" role="list">
+        <li><a href="#industries" class="nav-overlay-link">Industries</a></li>
+        <li><a href="#services" class="nav-overlay-link">Services</a></li>
+        <li><a href="#results" class="nav-overlay-link">Results</a></li>
+        <li><a href="#how-we-work" class="nav-overlay-link">How We Work</a></li>
+        <li><a href="#contact" class="nav-overlay-link">Contact</a></li>
+      </ul>
+      <div class="nav-overlay-cta">
+        <!-- US/CA PHONE NUMBER -->
+        <a href="tel:+1XXXXXXXXXX" style="font-size:15px;color:rgba(255,255,255,0.5);display:block;text-align:center;margin-bottom:16px;">+1 (XXX) XXX-XXXX</a>
+        <a href="CALENDLY_PLACEHOLDER" class="btn-primary" target="_blank" rel="noopener">Book Free Strategy Call →</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- =============================================
+         SECTION 3: HERO
+    ============================================= -->
+    <section class="hero" aria-label="Hero">
+      <div class="hero-inner">
+        <div class="hero-copy" data-reveal>
+          <span class="eyebrow">Digital Marketing for US &amp; Canada</span>
+          <h1 class="display-xl hero-headline">More Revenue. More Pipeline. More Market Share.</h1>
+          <p class="hero-sub">
+            We help e-commerce brands, SaaS companies, and real estate businesses across the US and Canada drive measurable growth — through performance-engineered paid campaigns, search domination strategies, and brand authority that converts skeptical buyers into paying customers.
+          </p>
+          <div class="hero-cta-row">
+            <a href="CALENDLY_PLACEHOLDER" class="btn-primary" target="_blank" rel="noopener" id="hero-primary-cta">Book a Free Strategy Call →</a>
+            <a href="#results" class="btn-ghost btn-ghost--dark">See Our Results ↓</a>
+          </div>
+          <div class="hero-trust">
+            <span>✓ Average 6–8× ROAS delivered</span>
+            <span>✓ Results within 90 days</span>
+            <span>✓ No long-term lock-ins</span>
+          </div>
+          <div class="hero-industry-pills">
+            <a href="#industries" class="industry-pill" data-tab="ecommerce">🛒 E-commerce &amp; D2C</a>
+            <a href="#industries" class="industry-pill" data-tab="saas">💻 SaaS &amp; Tech</a>
+            <a href="#industries" class="industry-pill" data-tab="realestate">🏠 Real Estate &amp; PropTech</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-shape hero-shape-1"></div>
+          <div class="hero-shape hero-shape-2"></div>
+          <div class="hero-shape hero-shape-3"></div>
+          <div class="hero-shape-core">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================
+         SECTION 4: STATS STRIP
+    ============================================= -->
+    <section class="stats-strip" aria-label="Key metrics">
+      <div class="stats-grid">
+        <div class="stat-item" data-reveal>
+          <span class="stat-number" data-target="50" data-suffix="+">50+</span>
+          <span class="stat-label">Campaigns Delivered</span>
+        </div>
+        <div class="stat-item" data-reveal>
+          <span class="stat-number" data-target="29" data-suffix="%+">29%+</span>
+          <span class="stat-label">Avg. Conversion Uplift</span>
+        </div>
+        <div class="stat-item" data-reveal>
+          <span class="stat-number" data-target="8" data-prefix="6–" data-suffix="×">6–8×</span>
+          <span class="stat-label">ROAS Achieved</span>
+        </div>
+        <div class="stat-item" data-reveal>
+          <span class="stat-number" data-target="90" data-suffix=" days">90 days</span>
+          <span class="stat-label">Time to First Result</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================
+         SECTION 5: INDUSTRY SELECTOR
+    ============================================= -->
+    <section class="industries-section" id="industries" aria-label="Industries we serve">
+      <div class="section-head-wrap" data-reveal>
+        <span class="eyebrow">Industries We Serve</span>
+        <h2 class="display-md">Three Markets. One Team That Understands All of Them.</h2>
+        <p class="body-md section-subhead">
+          Most marketing agencies run the same playbook regardless of who they're talking to. We don't. Our growth strategies for e-commerce brands, SaaS companies, and real estate businesses are built around how buyers in those markets actually discover, evaluate, and decide.
+        </p>
+      </div>
+      <div class="tab-btn-group" role="tablist" aria-label="Select industry">
+        <button class="tab-btn active" role="tab" aria-selected="true" aria-controls="tab-ecommerce" id="btn-ecommerce" data-tab="ecommerce">🛒 E-commerce &amp; D2C</button>
+        <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-saas" id="btn-saas" data-tab="saas">💻 SaaS &amp; Tech</button>
+        <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-realestate" id="btn-realestate" data-tab="realestate">🏠 Real Estate &amp; PropTech</button>
+      </div>
+
+      <!-- Tab: E-commerce -->
+      <div class="tab-panel active" id="tab-ecommerce" role="tabpanel" aria-labelledby="btn-ecommerce">
+        <div class="tab-panel-inner">
+          <div class="tab-copy">
+            <span class="eyebrow">E-commerce &amp; D2C Brands</span>
+            <h3 class="tab-copy-headline">Your Competitors Are Scaling With Better Ads and Better SEO. Now You Can Too.</h3>
+            <p>The US and Canadian D2C market is the most performance-marketing-driven environment on earth. Brands that have cracked their ROAS are scaling fast. Brands that haven't are watching their cost-per-acquisition climb while margins compress. The difference almost always comes down to campaign architecture, creative testing velocity, and conversion-rate infrastructure — not budget size.</p>
+            <p>We work with D2C and e-commerce brands to engineer paid campaigns that hit ROAS targets rather than just spend budgets, build organic search presence that compounds month over month, and develop the brand identity and product storytelling that earns customer trust before the first purchase.</p>
+            <div class="tab-service-pills">
+              <a href="#services" class="tab-service-pill">→ Performance Marketing</a>
+              <a href="#services" class="tab-service-pill">→ SEO</a>
+              <a href="#services" class="tab-service-pill">→ PR &amp; Branding</a>
+            </div>
+          </div>
+          <div class="tab-challenges">
+            <div class="challenge-card">
+              <h4>Rising CAC, shrinking margins</h4>
+              <p>iOS privacy changes and platform competition have pushed CPAs up across Meta and Google. We rebuild campaign structure and creative testing to fight back.</p>
+            </div>
+            <div class="challenge-card">
+              <h4>High traffic, low conversion</h4>
+              <p>Getting clicks is the easy part. We audit your landing page experience, funnel flow, and checkout path to convert the traffic you're already paying for.</p>
+            </div>
+            <div class="challenge-card">
+              <h4>Brand parity — everyone looks the same</h4>
+              <p>D2C markets commoditize fast. We build the brand positioning and creative differentiation that makes your product the obvious choice, not just another option.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab: SaaS -->
+      <div class="tab-panel" id="tab-saas" role="tabpanel" aria-labelledby="btn-saas">
+        <div class="tab-panel-inner">
+          <div class="tab-copy">
+            <span class="eyebrow">SaaS &amp; Technology Companies</span>
+            <h3 class="tab-copy-headline">Pipeline Is a Math Problem. We Engineer the Math.</h3>
+            <p>SaaS growth in the US and Canada comes down to pipeline — specifically, the volume, quality, and velocity of qualified leads entering your funnel at a cost your LTV can support. Most SaaS marketing teams are either over-relying on paid without the organic foundation to sustain it, or investing in content without the conversion infrastructure to turn readers into trials.</p>
+            <p>We work with SaaS and technology SMBs to build demand generation systems that drive qualified pipeline through performance marketing, rank for the high-intent search queries their buyers use during solution evaluation, and build the brand authority that makes enterprise buyers and investors take the company seriously.</p>
+            <div class="tab-service-pills">
+              <a href="#services" class="tab-service-pill">→ Performance Marketing</a>
+              <a href="#services" class="tab-service-pill">→ SEO</a>
+              <a href="#services" class="tab-service-pill">→ PR &amp; Branding</a>
+            </div>
+          </div>
+          <div class="tab-challenges">
+            <div class="challenge-card">
+              <h4>High CPCs on branded and category keywords</h4>
+              <p>SaaS search advertising is expensive and getting more competitive. We build account structures and bid strategies around your cost-per-trial or cost-per-MQL, not just clicks.</p>
+            </div>
+            <div class="challenge-card">
+              <h4>Content that ranks but doesn't convert</h4>
+              <p>SEO-driven content that brings in traffic but not pipeline is a resource drain. We align content architecture with buying intent so every article moves someone closer to a demo request.</p>
+            </div>
+            <div class="challenge-card">
+              <h4>Undifferentiated positioning in a crowded category</h4>
+              <p>When every SaaS product sounds the same, brand becomes the deciding factor. We build the messaging framework and PR strategy that makes your positioning unmistakable.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab: Real Estate -->
+      <div class="tab-panel" id="tab-realestate" role="tabpanel" aria-labelledby="btn-realestate">
+        <div class="tab-panel-inner">
+          <div class="tab-copy">
+            <span class="eyebrow">Real Estate &amp; PropTech</span>
+            <h3 class="tab-copy-headline">The Agents and Brokerages Winning More Listings Are the Ones Dominating Google. We Make That Happen.</h3>
+            <p>Real estate in the US and Canada is one of the most search-driven industries in existence. Buyers research neighborhoods, compare agents, and shortlist brokerages before making a single call. The agents and firms that rank for local, high-intent search queries and run tight paid campaigns to qualified buyer and seller segments are winning the lion's share of inbound leads.</p>
+            <p>We work with real estate brokerages, individual high-volume agents, and PropTech companies to build local SEO authority that drives consistent organic inbound, run geo-targeted paid campaigns engineered around cost-per-qualified-lead, and develop the personal brand and agency positioning that turns online visibility into trust.</p>
+            <div class="tab-service-pills">
+              <a href="#services" class="tab-service-pill">→ Performance Marketing</a>
+              <a href="#services" class="tab-service-pill">→ SEO</a>
+              <a href="#services" class="tab-service-pill">→ PR &amp; Branding</a>
+            </div>
+          </div>
+          <div class="tab-challenges">
+            <div class="challenge-card">
+              <h4>Dominated by Zillow, Realtor.com, and Redfin in search</h4>
+              <p>Portal sites own generic real estate keywords. We find and own the local, neighborhood-specific, and long-tail search terms where individual agents and brokerages can realistically rank.</p>
+            </div>
+            <div class="challenge-card">
+              <h4>High cost-per-click in local real estate paid search</h4>
+              <p>Real estate keywords in major US and Canadian markets are expensive. We engineer campaigns around qualified lead cost — buyers and sellers with genuine intent — not raw click volume.</p>
+            </div>
+            <div class="challenge-card">
+              <h4>Referral-dependent growth with no digital channel</h4>
+              <p>Referrals stop when relationships do. We build the digital pipeline that runs alongside your network so your lead flow doesn't depend on who you had coffee with last week.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================
+         SECTION 6: SERVICES
+    ============================================= -->
+    <section class="services-section" id="services" aria-label="Our services">
+      <div class="services-header" data-reveal>
+        <span class="eyebrow">Our Services</span>
+        <h2 class="display-lg" style="color:#fff;">Three Services. Fully Integrated. Built for Growth.</h2>
+        <p class="body-lg section-subhead">
+          Every service we offer feeds the other two. Performance marketing is amplified by strong SEO foundations. SEO compounds faster when paired with authoritative PR. And brand positioning makes every paid dollar work harder. We don't sell individual services in isolation — we build growth systems.
+        </p>
+      </div>
+      <div class="services-grid">
+
+        <!-- Service 1 -->
+        <div class="service-card" data-reveal>
+          <div class="service-num">01</div>
+          <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/>
+          </svg>
+          <h3 class="service-title">Performance Marketing</h3>
+          <p class="service-outcome">Average 6–8× ROAS delivered across active client campaigns</p>
+          <p class="service-body">We design, build, and continuously optimize paid campaigns on Google, Meta, and LinkedIn — engineered around your cost-per-acquisition target, not a spend budget. Every campaign starts with your commercial objective and works backward to channel selection, audience architecture, creative strategy, and bid management. We stop spending on what doesn't work and scale what does.</p>
+          <div class="accordion">
+            <div class="accordion-item">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="us-acc-p1">Google Ads (Search, Shopping &amp; Performance Max)<svg class="accordion-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+              <div class="accordion-body" id="us-acc-p1"><p>Intent-driven search campaigns built around your exact cost-per-acquisition target. We build account structures for sustainable scaling — not just strong launch metrics that degrade over 60 days.</p></div>
+            </div>
+            <div class="accordion-item">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="us-acc-p2">Meta Ads (Facebook &amp; Instagram)<svg class="accordion-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+              <div class="accordion-body" id="us-acc-p2"><p>Full-funnel campaigns across Meta platforms, from cold audience prospecting through retargeting. Creative is built for the platform's native formats and tested systematically against performance benchmarks.</p></div>
+            </div>
+            <div class="accordion-item">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="us-acc-p3">LinkedIn Ads<svg class="accordion-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+              <div class="accordion-body" id="us-acc-p3"><p>B2B-specific campaigns targeting decision-makers by job title, seniority, company size, and industry. Critical for SaaS companies and real estate firms selling to other businesses.</p></div>
+            </div>
+            <div class="accordion-item">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="us-acc-p4">Retargeting &amp; Funnel Optimization<svg class="accordion-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+              <div class="accordion-body" id="us-acc-p4"><p>Re-engagement campaigns that bring back visitors who didn't convert — paired with funnel analysis to identify and fix the specific drop-off points losing you the most revenue.</p></div>
+            </div>
+            <div class="accordion-item">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="us-acc-p5">Lead Generation Systems<svg class="accordion-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+              <div class="accordion-body" id="us-acc-p5"><p>End-to-end infrastructure from first click through to a sales-qualified lead: ad creative, landing page, lead capture form, and automated nurture sequence — all connected and tracked.</p></div>
+            </div>
+            <div class="accordion-item">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="us-acc-p6">Chat Funnels &amp; Automation<svg class="accordion-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+              <div class="accordion-body" id="us-acc-p6"><p>Automated chat and messaging workflows that qualify inbound leads 24/7, answer common questions, and route high-intent prospects to your sales team before they lose interest.</p></div>
+            </div>
+          </div>
+          <div class="service-cta"><a href="CALENDLY_PLACEHOLDER" target="_blank" rel="noopener" id="svc-paid-cta">Book a Performance Marketing Call →</a></div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="service-card" data-reveal>
+          <div class="service-num">02</div>
+          <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+          <h3 class="service-title">SEO</h3>
+          <p class="service-outcome">Top 3 Google rankings in 2.5 months — outranking 70+ established competitors</p>
+          <p class="service-body">For e-commerce brands, SaaS companies, and real estate businesses, organic search is the highest-ROI marketing channel that keeps working after the campaign ends. We build the technical foundations, content architecture, and domain authority signals that make that happen — and keep it compounding.</p>
+          <div class="accordion">
+            <div class="accordion-item">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="us-acc-s1">Technical SEO<svg class="accordion-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+              <div class="accordion-body" id="us-acc-s1"><p>Site speed, crawlability, Core Web Vitals, indexing errors, structured data, and canonical tag architecture — the foundations Google rewards and that most agencies skip because they're not glamorous.</p></div>
+            </div>
+            <div class="accordion-item">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="us-acc-s2">SEO Content Architecture<svg class="accordion-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+              <div class="accordion-body" id="us-acc-s2"><p>Topical authority strategy that maps your product or service to every query your buyers type during the research phase. We build the content cluster structure that signals expertise to Google and converts readers into leads.</p></div>
+            </div>
+            <div class="accordion-item">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="us-acc-s3">Keyword &amp; Competitor Research<svg class="accordion-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+              <div class="accordion-body" id="us-acc-s3"><p>Deep analysis of the search landscape in your specific market — who ranks, what for, what their content gap is, and exactly which terms your business can realistically own within 90 days.</p></div>
+            </div>
+            <div class="accordion-item">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="us-acc-s4">On-Page SEO Optimization<svg class="accordion-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+              <div class="accordion-body" id="us-acc-s4"><p>Title tags, meta descriptions, heading hierarchy, internal linking, schema markup, and image optimization across every priority page — executed systematically, not as an afterthought.</p></div>
+            </div>
+            <div class="accordion-item">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="us-acc-s5">Local SEO (US &amp; Canada)<svg class="accordion-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+              <div class="accordion-body" id="us-acc-s5"><p>Google Business Profile optimization, local citation building, and geo-specific ranking strategies for real estate businesses and service-area companies targeting clients in specific US or Canadian cities.</p></div>
+            </div>
+            <div class="accordion-item">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="us-acc-s6">E-commerce SEO<svg class="accordion-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+              <div class="accordion-body" id="us-acc-s6"><p>Product page optimization, category page architecture, faceted navigation handling, and review schema implementation — built specifically for Shopify, WooCommerce, and custom e-commerce platforms.</p></div>
+            </div>
+          </div>
+          <div class="service-cta"><a href="CALENDLY_PLACEHOLDER" target="_blank" rel="noopener" id="svc-seo-cta">Get a Free SEO Audit →</a></div>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="service-card" data-reveal>
+          <div class="service-num">03</div>
+          <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+          </svg>
+          <h3 class="service-title">PR &amp; Branding</h3>
+          <p class="service-outcome">The authority layer that makes your paid and organic spend work harder</p>
+          <p class="service-body">In competitive markets — D2C, SaaS, and real estate especially — buyers make shortlist decisions before they ever contact you. Our PR and branding work builds the authority layer that makes every other marketing activity more effective: your ads convert better, your organic content ranks faster, and your sales conversations start from a position of trust.</p>
+          <div class="accordion">
+            <div class="accordion-item">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="us-acc-r1">Brand Identity &amp; Strategy<svg class="accordion-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+              <div class="accordion-body" id="us-acc-r1"><p>Full brand system — positioning strategy, visual identity, messaging hierarchy, and brand guidelines — built to communicate authority to sophisticated North American buyers and investors.</p></div>
+            </div>
+            <div class="accordion-item">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="us-acc-r2">Digital PR<svg class="accordion-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+              <div class="accordion-body" id="us-acc-r2"><p>Strategic media placements, thought leadership content, and high-authority backlink acquisition that simultaneously builds your brand reputation and strengthens your search authority.</p></div>
+            </div>
+            <div class="accordion-item">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="us-acc-r3">PR &amp; Reputation Management<svg class="accordion-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+              <div class="accordion-body" id="us-acc-r3"><p>Proactive brand-building and reactive reputation management across media, review platforms, and search results — protecting and growing how your company is perceived at every touchpoint.</p></div>
+            </div>
+            <div class="accordion-item">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="us-acc-r4">Commercial Ads &amp; Content Production<svg class="accordion-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+              <div class="accordion-body" id="us-acc-r4"><p>Professional video and visual content for paid social, YouTube, and digital campaigns — produced to the quality standard that North American audiences expect from brands they buy from.</p></div>
+            </div>
+            <div class="accordion-item">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="us-acc-r5">CGI Advertising<svg class="accordion-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+              <div class="accordion-body" id="us-acc-r5"><p>Photorealistic product visuals at a fraction of traditional shoot costs — especially effective for D2C e-commerce brands that need premium visual content at scale.</p></div>
+            </div>
+            <div class="accordion-item">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="us-acc-r6">Integrated Marketing<svg class="accordion-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+              <div class="accordion-body" id="us-acc-r6"><p>Unified cross-channel strategy that coordinates paid, organic, and PR activity around one consistent message — so every channel reinforces the others instead of running in silos.</p></div>
+            </div>
+          </div>
+          <div class="service-cta"><a href="CALENDLY_PLACEHOLDER" target="_blank" rel="noopener" id="svc-pr-cta">Build Your Brand Authority →</a></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =============================================
+         SECTION 7: RESULTS
+    ============================================= -->
+    <section class="results-section" id="results" aria-label="Case studies">
+      <div class="section-head-wrap" data-reveal>
+        <span class="eyebrow">Proof of Work</span>
+        <h2 class="display-md">Real Engagements. Documented Outcomes.</h2>
+        <p class="body-md section-subhead">Every case study below reflects actual client work — real challenge, real strategy, real outcome. The context has been adapted to show direct relevance for US and Canadian businesses in our target sectors.</p>
+      </div>
+      <div class="cs-grid">
+
+        <!-- Card 1: SEO -->
+        <article class="cs-card" data-reveal>
+          <!-- IMAGE: SEO case study cover, blue tones, 1200×400px -->
+          <div class="cs-cover" style="background: linear-gradient(135deg, #E8F0FE 0%, #C7D9F8 100%);">
+            <svg class="cs-cover-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </div>
+          <div class="cs-body">
+            <div class="cs-tags"><span class="cs-cat-badge">SEO</span><span class="cs-industry-tag">Applicable: SaaS · E-commerce · Real Estate</span></div>
+            <h3 class="cs-title">From Google Invisibility to Top 3 Rankings in 2.5 Months</h3>
+            <div class="cs-metrics">
+              <div class="cs-metric"><span class="cs-metric-value">Top 3</span><span class="cs-metric-label">Rankings</span></div>
+              <div class="cs-metric"><span class="cs-metric-value">2.5mo</span><span class="cs-metric-label">Time to result</span></div>
+              <div class="cs-metric"><span class="cs-metric-value">70+</span><span class="cs-metric-label">Competitors outranked</span></div>
+            </div>
+            <p class="cs-body-text">A professional services company had completely lost Google visibility following a domain migration — with 70+ entrenched competitors ranking for the same high-intent commercial terms. Through structured technical SEO recovery and a content repositioning strategy, we restored domain authority and hit top 3 rankings within 10 weeks.</p>
+            <p class="cs-relevance">Directly applicable to SaaS companies competing for category keywords, e-commerce brands fighting for product-search rankings, and real estate firms targeting local search terms.</p>
+            <a href="#contact" class="cs-link">Read Full Case Study →</a>
+          </div>
+        </article>
+
+        <!-- Card 2: Lead Gen -->
+        <article class="cs-card" data-reveal>
+          <!-- IMAGE: Lead generation case study cover, warm orange tones, 1200×400px -->
+          <div class="cs-cover" style="background: linear-gradient(135deg, #FFF0EB 0%, #FFD5C2 100%);">
+            <svg class="cs-cover-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </div>
+          <div class="cs-body">
+            <div class="cs-tags"><span class="cs-cat-badge">Lead Generation</span><span class="cs-industry-tag">Applicable: SaaS · Real Estate</span></div>
+            <h3 class="cs-title">A Repeatable Lead Generation System at a Defined Cost Per Qualified Lead</h3>
+            <div class="cs-metrics">
+              <div class="cs-metric"><span class="cs-metric-value">CPL</span><span class="cs-metric-label">Predictable cost</span></div>
+              <div class="cs-metric"><span class="cs-metric-value">5-stage</span><span class="cs-metric-label">Nurture sequence</span></div>
+              <div class="cs-metric"><span class="cs-metric-value">90 days</span><span class="cs-metric-label">Launch to optimized</span></div>
+            </div>
+            <p class="cs-body-text">A premium service business needed to replace referral dependency with a scalable, measurable inbound channel. We built the full system — paid campaign, conversion-optimized landing page, lead capture, and automated nurture — delivering consistent qualified pipeline at a defined and predictable cost per lead.</p>
+            <p class="cs-relevance">Directly applicable to real estate brokerages building buyer/seller lead pipelines and SaaS companies seeking cost-predictable MQL generation.</p>
+            <a href="#contact" class="cs-link">Read Full Case Study →</a>
+          </div>
+        </article>
+
+        <!-- Card 3: PR & Branding -->
+        <article class="cs-card" data-reveal>
+          <!-- IMAGE: Brand authority case study cover, green tones, 1200×400px -->
+          <div class="cs-cover" style="background: linear-gradient(135deg, #F0FFF4 0%, #C6F6D5 100%);">
+            <svg class="cs-cover-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <div class="cs-body">
+            <div class="cs-tags"><span class="cs-cat-badge">PR &amp; Branding</span><span class="cs-industry-tag">Applicable: E-commerce · SaaS · Real Estate</span></div>
+            <h3 class="cs-title">From Unknown Brand to Recognized Authority — In One Quarter</h3>
+            <div class="cs-metrics">
+              <div class="cs-metric"><span class="cs-metric-value">+340%</span><span class="cs-metric-label">Profile visibility</span></div>
+              <div class="cs-metric"><span class="cs-metric-value">Auto</span><span class="cs-metric-label">Lead qualification</span></div>
+              <div class="cs-metric"><span class="cs-metric-value">3mo</span><span class="cs-metric-label">Full system live</span></div>
+            </div>
+            <p class="cs-body-text">A specialist service provider needed to translate genuine expertise into visible online authority and convert that visibility into consistent inbound inquiries. We built the brand positioning strategy, content system, and automated qualification workflow that turned their profile into a revenue-generating asset.</p>
+            <p class="cs-relevance">Directly applicable to D2C founders building brand trust, SaaS companies positioning for enterprise sales, and real estate agents building personal brand authority.</p>
+            <a href="#contact" class="cs-link">Read Full Case Study →</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- =============================================
+         SECTION 8: WHY DD
+    ============================================= -->
+    <section class="why-section" aria-label="Why work with us">
+      <div class="section-head-wrap" data-reveal>
+        <span class="eyebrow">Why Work With Us</span>
+        <h2 class="display-md">Award-Winning Work. No-BS Accountability.</h2>
+        <p class="body-md section-subhead">We won Best Performance Marketing &amp; SEO Agency at the Global Digital Marketing Awards 2026. That's a data point. Here's what actually matters when you're deciding who to trust with your marketing budget.</p>
+      </div>
+      <div class="value-grid">
+        <div class="value-card" data-reveal>
+          <svg class="value-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <h3>Industry-Specific Strategy</h3>
+          <p>We don't run the same playbook for a D2C skincare brand and a SaaS company. Every strategy is built around how buyers in your specific market research, evaluate, and decide — because generic marketing produces generic results.</p>
+        </div>
+        <div class="value-card" data-reveal>
+          <svg class="value-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+          <h3>ROI-First Reporting</h3>
+          <p>Every monthly report focuses on one question: did we grow your business? You see revenue impact, pipeline generated, and cost per acquisition — not impressions and engagement rate.</p>
+        </div>
+        <div class="value-card" data-reveal>
+          <svg class="value-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>
+          <h3>Full Ownership of Everything We Build</h3>
+          <p>Every ad account, content asset, landing page, and creative file we produce belongs to you. You're not renting access to your own marketing. Ever.</p>
+        </div>
+        <div class="value-card" data-reveal>
+          <svg class="value-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          <h3>CCPA &amp; Privacy-Compliant Campaigns</h3>
+          <p>All campaigns, data capture workflows, and tracking setups are built to current US privacy standards — including CCPA for California-based audiences and Canadian PIPEDA requirements.</p>
+        </div>
+        <div class="value-card" data-reveal>
+          <svg class="value-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <h3>Measurable Progress in 90 Days</h3>
+          <p>We don't ask for 6-month commitments before you see results. Most clients see measurable movement within the first 30–45 days and meaningful ROI within 90.</p>
+        </div>
+        <div class="value-card" data-reveal>
+          <svg class="value-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+          <h3>No Lock-In Beyond the First 3 Months</h3>
+          <p>Our initial engagement is 3 months. If the results aren't there, we don't expect you to stay. The reason our client retention is high is because the results are there.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================
+         SECTION 9: PROCESS
+    ============================================= -->
+    <section class="process-section" id="how-we-work" aria-label="How we work">
+      <div class="section-head-wrap" data-reveal>
+        <span class="eyebrow">Our Process</span>
+        <h2 class="display-md">From First Call to First Result in Six Weeks.</h2>
+        <p class="process-sub">We run a structured engagement model so you always know what's happening, what's coming next, and what it's producing. No black box. No "trust us, it takes time."</p>
+      </div>
+      <div class="process-steps">
+        <div class="process-step" data-reveal>
+          <div class="step-num-wrap" aria-hidden="true"><span class="step-num">01</span></div>
+          <div class="step-timing">Week 1</div>
+          <h3 class="step-title">Discovery</h3>
+          <p class="step-desc">We audit your existing campaigns, search rankings, competitor landscape, and funnel performance. You complete a short intake form. We handle the analysis.</p>
+          <p class="step-output">Output: Growth opportunity map + agreed KPI targets</p>
+        </div>
+        <div class="process-step" data-reveal>
+          <div class="step-num-wrap" aria-hidden="true"><span class="step-num">02</span></div>
+          <div class="step-timing">Week 2</div>
+          <h3 class="step-title">Strategy</h3>
+          <p class="step-desc">We build your custom 90-day growth roadmap — channel mix, audience strategy, content priorities, and budget allocation — and walk you through it on a live video call.</p>
+          <p class="step-output">Output: 90-day strategy document + campaign calendar</p>
+        </div>
+        <div class="process-step" data-reveal>
+          <div class="step-num-wrap" aria-hidden="true"><span class="step-num">03</span></div>
+          <div class="step-timing">Weeks 3–4</div>
+          <h3 class="step-title">Build &amp; Launch</h3>
+          <p class="step-desc">Campaigns go live. Content is published. Automation is activated. You get access to a live performance dashboard from day one.</p>
+          <p class="step-output">Output: Active campaigns, tracking live, shared dashboard access</p>
+        </div>
+        <div class="process-step" data-reveal>
+          <div class="step-num-wrap" aria-hidden="true"><span class="step-num">04</span></div>
+          <div class="step-timing">Month 2 Onwards</div>
+          <h3 class="step-title">Optimize &amp; Scale</h3>
+          <p class="step-desc">Weekly optimizations based on performance data. Monthly plain-language report: what happened, what it cost, what it produced, what's changing next month.</p>
+          <p class="step-output">Output: Monthly report + ongoing optimization</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================
+         SECTION 10: DUAL CONVERSION
+    ============================================= -->
+    <section class="contact-section" id="contact" aria-label="Get started">
+      <div class="contact-header" data-reveal>
+        <span class="eyebrow">Get Started</span>
+        <h2 class="display-lg" style="color:#fff;">Ready to Grow Your US or Canadian Business?</h2>
+        <p class="body-lg section-subhead" style="color:var(--color-text-tertiary);">Two ways to connect — book a call if you want to talk strategy now, or send us a message if you'd like us to reach out to you.</p>
+      </div>
+      <div class="contact-cols">
+
+        <!-- Primary: Calendly -->
+        <div class="contact-col-primary" data-reveal>
+          <span class="contact-col-label">Preferred</span>
+          <h3 class="contact-col-title">Book a Free Strategy Call</h3>
+          <p class="contact-col-body">30 minutes. We'll review your current marketing, identify the three highest-leverage opportunities specific to your industry, and outline a realistic plan. No sales pressure. No obligation.</p>
+          <ul class="contact-expect" role="list">
+            <li><span class="expect-dot" aria-hidden="true"></span>Review of your current campaigns, rankings, and funnel</li>
+            <li><span class="expect-dot" aria-hidden="true"></span>Competitor analysis in your specific market</li>
+            <li><span class="expect-dot" aria-hidden="true"></span>Prioritized list of recommendations you can act on immediately</li>
+            <li><span class="expect-dot" aria-hidden="true"></span>Available Monday–Friday, US and Canada time zones</li>
+          </ul>
+          <!-- CALENDLY BOOKING BUTTON — PRIMARY CTA -->
+          <!-- Replace CALENDLY_PLACEHOLDER with your Calendly link before launch -->
+          <a href="CALENDLY_PLACEHOLDER" class="btn-white btn-large" target="_blank" rel="noopener" id="primary-calendly-cta">
+            Book My Free Strategy Call →
+          </a>
+          <p class="contact-availability">Usually available within 2 business days · 30 minutes · Video call</p>
+        </div>
+
+        <!-- Secondary: Contact Form -->
+        <div class="contact-col-secondary" data-reveal>
+          <h3 class="contact-col-title">Send Us a Message</h3>
+          <p class="contact-col-body">Prefer email? Fill in the form and we'll get back to you within one business day.</p>
+
+          <!-- CONTACT FORM — SECONDARY CONVERSION -->
+          <!-- Replace FORMSPREE_PLACEHOLDER with your Formspree endpoint before launch -->
+          <!-- Sign up free at formspree.io — takes 5 minutes -->
+          <form id="contact-form" method="POST" action="FORMSPREE_PLACEHOLDER" class="contact-form" novalidate aria-label="Contact form">
+            <div class="form-row">
+              <input type="text" name="name" placeholder="Your Full Name" required autocomplete="name" aria-label="Full name" />
+              <input type="email" name="email" placeholder="Work Email Address" required autocomplete="email" aria-label="Email address" />
+            </div>
+            <input type="text" name="company" placeholder="Company Name" autocomplete="organization" aria-label="Company name" />
+            <select name="industry" required aria-label="Your industry">
+              <option value="" disabled selected>Your Industry</option>
+              <option value="ecommerce">E-commerce / D2C Brand</option>
+              <option value="saas">SaaS / Technology</option>
+              <option value="real-estate">Real Estate / PropTech</option>
+              <option value="other">Other</option>
+            </select>
+            <select name="service" required aria-label="Primary service needed">
+              <option value="" disabled selected>Primary Service You Need</option>
+              <option value="performance-marketing">Performance Marketing</option>
+              <option value="seo">SEO</option>
+              <option value="pr-branding">PR &amp; Branding</option>
+              <option value="full-strategy">Full Growth Strategy</option>
+              <option value="unsure">Not Sure Yet — Need Advice</option>
+            </select>
+            <textarea name="message" placeholder="Tell us about your business and what you want to achieve (optional)" rows="3" aria-label="Message (optional)"></textarea>
+            <button type="submit" class="btn-primary form-submit" id="form-submit-btn">Send Message →</button>
+            <div id="form-success" style="display:none; color:#4ADE80; font-size:14px; padding:14px 0; text-align:center;" role="alert">
+              ✓ Message sent. We'll be in touch within one business day.
+            </div>
+            <div id="form-error" style="display:none; color:#F87171; font-size:14px; padding:14px 0; text-align:center;" role="alert">
+              Something went wrong. Please email us directly at <a href="mailto:info@digitaldhindora.com" style="color:#F87171;text-decoration:underline;">info@digitaldhindora.com</a>
+            </div>
+          </form>
+        </div>
+
+      </div>
+
+      <!-- Direct contact strip -->
+      <div class="contact-direct">
+        <p>Or reach us directly</p>
+        <div class="contact-direct-links">
+          <!-- US/CA PHONE NUMBER — replace before launch -->
+          <a href="tel:+1XXXXXXXXXX">+1 (XXX) XXX-XXXX</a>
+          <a href="mailto:info@digitaldhindora.com">info@digitaldhindora.com</a>
+          <a href="https://wa.me/918828289841" target="_blank" rel="noopener" class="wa-link">WhatsApp →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================
+         SECTION 11: TRUST & RECOGNITION
+    ============================================= -->
+    <section class="trust-section" aria-label="Recognition and testimonials">
+      <div class="section-head-wrap" data-reveal>
+        <span class="eyebrow">Recognized &amp; Trusted</span>
+        <h2 class="display-md">Built on Real Results. Backed by Industry Recognition.</h2>
+      </div>
+      <div class="awards-row">
+        <div class="award-card" data-reveal>
+          <svg class="award-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/>
+          </svg>
+          <div>
+            <p class="award-org">Global Digital Marketing Awards 2026</p>
+            <h3 class="award-category">Best Performance Marketing &amp; SEO Agency</h3>
+            <p class="award-desc">Recognized across 50+ countries for measurable, scalable, and consistent client campaign results.</p>
+            <a href="https://digitaldhindora.com/awards.html" class="award-link" rel="noopener">→ Award details</a>
+          </div>
+        </div>
+        <div class="award-card" data-reveal>
+          <svg class="award-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+          </svg>
+          <div>
+            <p class="award-org">World Digital Marketing Congress</p>
+            <h3 class="award-category">Most Admired Digital Marketer</h3>
+            <!-- IMAGE: founder — Shravani Bhalerao headshot, circular crop, 60×60px -->
+            <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px;">
+              <div style="width:40px;height:40px;border-radius:50%;background:var(--color-accent-light);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:var(--color-accent);flex-shrink:0;">SB</div>
+              <p class="award-recipient">Shravani Bhalerao, Founder — Digital Dhindora</p>
+            </div>
+            <p class="award-desc">Recognized for practitioner-led performance marketing leadership and a results-over-credentials philosophy.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- TESTIMONIALS — Replace with real US/Canada client testimonials before launch -->
+      <div class="testimonials-grid">
+        <div class="testimonial-card" data-reveal>
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="testimonial-quote">"We'd burned through two agencies that promised results and delivered reports. Digital Dhindora was different from week one — they came with a specific strategy for our category, not a generic deck. Our ROAS hit target inside the first 60 days and has held since."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">GM</div>
+            <div><p class="testimonial-role">Growth Manager</p></div>
+          </div>
+          <div style="margin-top:12px;"><span class="industry-badge">E-commerce</span></div>
+        </div>
+        <div class="testimonial-card" data-reveal>
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="testimonial-quote">"Our MQL volume was inconsistent and our content wasn't converting. Digital Dhindora rebuilt the content architecture around buying intent and restructured our paid campaigns around trial cost. Three months in, pipeline is up significantly and CPL is down. The reporting is clear and honest."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">MD</div>
+            <div><p class="testimonial-role">Marketing Director</p></div>
+          </div>
+          <div style="margin-top:12px;"><span class="industry-badge">SaaS</span></div>
+        </div>
+        <div class="testimonial-card" data-reveal>
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="testimonial-quote">"I was skeptical about digital marketing in real estate — most of it feels generic. What Digital Dhindora built was specific to my market. Local SEO is driving consistent organic leads and the paid campaigns are pulling in qualified buyers and sellers at a cost that makes sense for the GCI I'm closing."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">HM</div>
+            <div><p class="testimonial-role">Head of Marketing</p></div>
+          </div>
+          <div style="margin-top:12px;"><span class="industry-badge">Real Estate</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================
+         SECTION 12: FINAL CTA BANNER
+    ============================================= -->
+    <section class="cta-banner" aria-label="Book a strategy call">
+      <div class="cta-banner-inner" data-reveal>
+        <h2 class="display-md">Get a Free Audit of Your US or Canadian Marketing Performance.</h2>
+        <p class="cta-banner-body">In your free strategy call, we'll analyze your campaigns, search rankings, and competitor positioning — and give you a prioritized roadmap of what to fix first. No charge. No obligation. No follow-up barrage.</p>
+        <div class="cta-reassure">
+          <span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            Delivered during your 30-min call
+          </span>
+          <span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            Specific to your industry
+          </span>
+          <span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            Yours to keep either way
+          </span>
+        </div>
+        <a href="CALENDLY_PLACEHOLDER" class="btn-white btn-large" target="_blank" rel="noopener" id="banner-calendly-cta">Book My Free Strategy Call →</a>
+        <p class="cta-sub">Usually available within 2 business days · US &amp; Canada time zones · 30 minutes</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =============================================
+       SECTION 13: FOOTER
+  ============================================= -->
+  <footer class="site-footer" aria-label="Site footer">
+    <div class="footer-row-1">
+      <a href="https://digitaldhindora.com" class="footer-logo" aria-label="Digital Dhindora">
+        <span class="nav-logo-mark" aria-hidden="true"></span>Digital Dhindora
+      </a>
+      <p class="footer-copyright">© 2026 Digital Dhindora</p>
+      <div class="footer-socials" role="list">
+        <a href="https://www.linkedin.com/company/digitaldhindora" target="_blank" rel="noopener" aria-label="Digital Dhindora on LinkedIn" role="listitem">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="https://www.instagram.com/digitaldhindora" target="_blank" rel="noopener" aria-label="Digital Dhindora on Instagram" role="listitem">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a href="https://www.facebook.com/digitaldhindora" target="_blank" rel="noopener" aria-label="Digital Dhindora on Facebook" role="listitem">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-row-2">
+      <span>All campaigns compliant with CCPA &amp; Canadian PIPEDA</span>
+      <span>·</span>
+      <a href="https://digitaldhindora.com/privacy" rel="noopener">Privacy Policy</a>
+      <span>·</span>
+      <a href="https://digitaldhindora.com" rel="noopener">Main Website</a>
+      <span>·</span>
+      <a href="https://digitaldhindora.com/euk" rel="noopener">UK Page</a>
+    </div>
+  </footer>
+
+  <!-- =============================================
+       FLOATING WHATSAPP
+  ============================================= -->
+  <a href="https://wa.me/918828289841?text=Hi%2C%20I'd%20like%20to%20discuss%20my%20US%20or%20Canada%20marketing%20goals"
+     class="whatsapp-float" id="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+    <span class="wa-label">Chat with us</span>
+    <span class="wa-dismiss" id="wa-dismiss" role="button" aria-label="Dismiss WhatsApp button" tabindex="0">×</span>
+  </a>
+
+  <!-- MOBILE STICKY BAR -->
+  <div class="mobile-sticky-bar" id="mobile-sticky-bar" role="complementary" aria-label="Book a strategy call">
+    <p>Free strategy call for US &amp; Canadian businesses</p>
+    <a href="CALENDLY_PLACEHOLDER" class="btn-primary btn-small" id="sticky-calendly-cta">Book Now →</a>
+  </div>
+
+  <!-- =============================================
+       JAVASCRIPT
+  ============================================= -->
+  <script>
+    /* ============================================
+       DIGITAL DHINDORA — USCA PAGE JAVASCRIPT
+    ============================================ */
+
+    // 0. GLOBAL CONFIG
+    const CALENDLY_URL = 'https://bookings.cloud.microsoft/bookwithme/user/17e344e0f2e04fbebb7defc2a87bdced%40digitaldhindora.com/meetingtype/PpbvsN0WzkKJuHHlzf_26g2?anonymous&ismsaljsauthenabled';
+
+    document.addEventListener('DOMContentLoaded', function () {
+
+      // Set all Calendly hrefs
+      document.querySelectorAll('[href="CALENDLY_PLACEHOLDER"]').forEach(function (el) {
+        el.href = CALENDLY_URL;
+      });
+
+      // =============================================
+      // 1. STICKY NAV
+      // =============================================
+      var nav = document.getElementById('site-nav');
+      function handleScroll() {
+        nav.classList.toggle('scrolled', window.scrollY > 60);
+        checkStickyBar();
+      }
+      window.addEventListener('scroll', handleScroll, { passive: true });
+      handleScroll();
+
+      // =============================================
+      // 2. MOBILE MENU
+      // =============================================
+      var hamburger = document.getElementById('nav-hamburger');
+      var overlay   = document.getElementById('nav-overlay');
+      var closeBtn  = document.getElementById('nav-close');
+
+      function openMenu() {
+        overlay.classList.add('open');
+        hamburger.setAttribute('aria-expanded', 'true');
+        document.body.style.overflow = 'hidden';
+        closeBtn.focus();
+      }
+      function closeMenu() {
+        overlay.classList.remove('open');
+        hamburger.setAttribute('aria-expanded', 'false');
+        document.body.style.overflow = '';
+        hamburger.focus();
+      }
+      hamburger.addEventListener('click', openMenu);
+      closeBtn.addEventListener('click', closeMenu);
+      overlay.querySelectorAll('.nav-overlay-link').forEach(function (l) { l.addEventListener('click', closeMenu); });
+      overlay.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') closeMenu();
+        if (e.key === 'Tab') {
+          var focusable = Array.from(overlay.querySelectorAll('button, a, [tabindex]:not([tabindex="-1"])'));
+          var first = focusable[0], last = focusable[focusable.length - 1];
+          if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+          else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+        }
+      });
+
+      // =============================================
+      // 3. INDUSTRY TABS
+      // =============================================
+      var tabBtns   = document.querySelectorAll('.tab-btn');
+      var tabPanels = document.querySelectorAll('.tab-panel');
+
+      function activateTab(targetId) {
+        tabBtns.forEach(function (btn) {
+          var active = btn.dataset.tab === targetId;
+          btn.classList.toggle('active', active);
+          btn.setAttribute('aria-selected', active ? 'true' : 'false');
+        });
+        tabPanels.forEach(function (panel) {
+          panel.classList.toggle('active', panel.id === 'tab-' + targetId);
+        });
+      }
+
+      tabBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () { activateTab(btn.dataset.tab); });
+        btn.addEventListener('keydown', function (e) {
+          var arr = Array.from(tabBtns), idx = arr.indexOf(btn);
+          if (e.key === 'ArrowRight') { var next = arr[(idx + 1) % arr.length]; next.click(); next.focus(); }
+          if (e.key === 'ArrowLeft')  { var prev = arr[(idx - 1 + arr.length) % arr.length]; prev.click(); prev.focus(); }
+        });
+      });
+
+      // Hero industry pills
+      document.querySelectorAll('.industry-pill[data-tab]').forEach(function (pill) {
+        pill.addEventListener('click', function (e) {
+          e.preventDefault();
+          activateTab(pill.dataset.tab);
+          var sec = document.getElementById('industries');
+          if (sec) window.scrollTo({ top: sec.offsetTop - 80, behavior: 'smooth' });
+        });
+      });
+
+      // Tab service pills (smooth scroll to services section)
+      document.querySelectorAll('.tab-service-pill').forEach(function (pill) {
+        pill.addEventListener('click', function (e) {
+          e.preventDefault();
+          var sec = document.getElementById('services');
+          if (sec) window.scrollTo({ top: sec.offsetTop - 80, behavior: 'smooth' });
+        });
+      });
+
+      // =============================================
+      // 4. ACCORDIONS
+      // =============================================
+      document.querySelectorAll('.accordion-trigger').forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          var bodyId  = trigger.getAttribute('aria-controls');
+          var body    = document.getElementById(bodyId);
+          var isOpen  = trigger.classList.contains('open');
+          var parentAcc = trigger.closest('.accordion');
+          parentAcc.querySelectorAll('.accordion-trigger').forEach(function (t) {
+            t.classList.remove('open'); t.setAttribute('aria-expanded', 'false');
+          });
+          parentAcc.querySelectorAll('.accordion-body').forEach(function (b) { b.classList.remove('open'); });
+          if (!isOpen) {
+            trigger.classList.add('open'); trigger.setAttribute('aria-expanded', 'true'); body.classList.add('open');
+          }
+        });
+      });
+
+      // =============================================
+      // 5. COUNTER ANIMATION
+      // =============================================
+      function easeOutQuart(t) { return 1 - Math.pow(1 - t, 4); }
+      function animateCounter(el) {
+        if (el.dataset.animated) return;
+        el.dataset.animated = 'true';
+        var target   = parseInt(el.dataset.target, 10);
+        var suffix   = el.dataset.suffix  || '';
+        var prefix   = el.dataset.prefix  || '';
+        var duration = 1800;
+        var start    = null;
+        function step(ts) {
+          if (!start) start = ts;
+          var elapsed  = ts - start;
+          var progress = Math.min(elapsed / duration, 1);
+          var current  = Math.round(easeOutQuart(progress) * target);
+          el.textContent = prefix + current + suffix;
+          if (progress < 1) requestAnimationFrame(step);
+          else el.textContent = prefix + target + suffix;
+        }
+        requestAnimationFrame(step);
+      }
+      var counterObs = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { if (e.isIntersecting) { animateCounter(e.target); counterObs.unobserve(e.target); } });
+      }, { threshold: 0.5 });
+      document.querySelectorAll('.stat-number[data-target]').forEach(function (el) { counterObs.observe(el); });
+
+      // =============================================
+      // 6. SMOOTH SCROLL (anchor links)
+      // =============================================
+      document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+        a.addEventListener('click', function (e) {
+          var target = document.querySelector(a.getAttribute('href'));
+          if (target) { e.preventDefault(); window.scrollTo({ top: target.offsetTop - 80, behavior: 'smooth' }); }
+        });
+      });
+
+      // =============================================
+      // 7. CONTACT FORM SUBMISSION
+      // =============================================
+      var form       = document.getElementById('contact-form');
+      var submitBtn  = document.getElementById('form-submit-btn');
+      var successMsg = document.getElementById('form-success');
+      var errorMsg   = document.getElementById('form-error');
+
+      if (form) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          submitBtn.disabled = true;
+          submitBtn.textContent = 'Sending...';
+          fetch(form.action, {
+            method: 'POST',
+            body: new FormData(form),
+            headers: { 'Accept': 'application/json' }
+          })
+          .then(function (res) {
+            if (res.ok) {
+              successMsg.style.display = 'block';
+              errorMsg.style.display = 'none';
+              form.querySelectorAll('input, select, textarea').forEach(function (f) { f.style.display = 'none'; });
+              submitBtn.style.display = 'none';
+            } else {
+              throw new Error('Server error');
+            }
+          })
+          .catch(function () {
+            errorMsg.style.display = 'block';
+            submitBtn.disabled = false;
+            submitBtn.textContent = 'Send Message →';
+          });
+        });
+      }
+
+      // =============================================
+      // 8. WHATSAPP FLOAT
+      // =============================================
+      var waFloat    = document.getElementById('whatsapp-float');
+      var waDismiss  = document.getElementById('wa-dismiss');
+      var waDismissed = sessionStorage.getItem('wa_dismissed');
+
+      function showWA() { if (!waDismissed) waFloat.classList.add('visible'); }
+      if (window.innerWidth <= 768) { showWA(); }
+      else { setTimeout(showWA, 6000); }
+
+      if (waDismiss) {
+        waDismiss.addEventListener('click', function (e) {
+          e.preventDefault(); e.stopPropagation();
+          waFloat.classList.remove('visible');
+          sessionStorage.setItem('wa_dismissed', '1');
+          waDismissed = '1';
+        });
+        waDismiss.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); waDismiss.click(); }
+        });
+      }
+
+      // =============================================
+      // 9. MOBILE STICKY BAR
+      // =============================================
+      var stickyBar  = document.getElementById('mobile-sticky-bar');
+      var stickyShown = false;
+      function checkStickyBar() {
+        if (window.innerWidth > 768) return;
+        if (!stickyShown && (window.scrollY + window.innerHeight) / document.body.scrollHeight > 0.5) {
+          stickyBar.classList.add('visible');
+          stickyShown = true;
+        }
+      }
+
+      // =============================================
+      // 10. SCROLL REVEAL
+      // =============================================
+      var revealObs = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add('revealed'); revealObs.unobserve(e.target); }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+      document.querySelectorAll('[data-reveal]').forEach(function (el, i) {
+        el.style.transitionDelay = (i % 6) * 0.07 + 's';
+        revealObs.observe(el);
+      });
+
+      // =============================================
+      // 11. ACTIVE NAV HIGHLIGHT
+      // =============================================
+      var navAnchors = Array.from(document.querySelectorAll('.nav-links a[href^="#"]'));
+      var sections   = navAnchors.map(function (a) { return { link: a, el: document.querySelector(a.getAttribute('href')) }; }).filter(function (s) { return s.el; });
+      window.addEventListener('scroll', function () {
+        var scrollY = window.scrollY + 130;
+        var active  = null;
+        sections.forEach(function (s) { if (s.el.offsetTop <= scrollY) active = s; });
+        navAnchors.forEach(function (a) { a.style.color = ''; });
+        if (active) active.link.style.color = 'var(--color-accent)';
+      }, { passive: true });
+
+    }); // end DOMContentLoaded
+  </script>
+
+</body>
+</html>
